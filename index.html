@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدينة المها | قوانين السيرفر</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Tahoma, sans-serif;
+            background: #0b0b0b;
+            color: white;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #171717, #0d0d0d);
+            border-bottom: 2px solid #b00000;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #b00000;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            color: #d00000;
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #aaa;
+            font-size: 16px;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: #111;
+            border-bottom: 1px solid #292929;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin: 5px 10px;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #b00000;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .welcome {
+            background: linear-gradient(145deg, #151515, #0f0f0f);
+            border: 1px solid #292929;
+            border-right: 4px solid #b00000;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .welcome h2 {
+            color: #d00000;
+            margin-bottom: 10px;
+        }
+
+        .rules {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .rule-box {
+            background: #151515;
+            border: 1px solid #292929;
+            border-radius: 12px;
+            padding: 22px;
+            transition: 0.3s;
+        }
+
+        .rule-box:hover {
+            transform: translateY(-5px);
+            border-color: #b00000;
+        }
+
+        .rule-box h3 {
+            color: #d00000;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .rule-box ul {
+            padding-right: 20px;
+        }
+
+        .rule-box li {
+            margin-bottom: 8px;
+            color: #ddd;
+        }
+
+        .important {
+            margin-top: 30px;
+            background: #190909;
+            border: 1px solid #700000;
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .important h2 {
+            color: #ff2222;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: 50px;
+            background: #111;
+            border-top: 1px solid #292929;
+            text-align: center;
+            padding: 25px;
+            color: #888;
+        }
+
+        footer span {
+            color: #d00000;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                width: 94%;
+            }
+
+            nav a {
+                margin: 3px;
+                padding: 7px 10px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <!-- إذا عندك صورة للوقو، تقدر تحط رابطها هنا -->
+    <div style="
+        width:110px;
+        height:110px;
+        margin:0 auto 15px;
+        border-radius:50%;
+        background:#b00000;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:45px;
+        font-weight:bold;
+        border:3px solid #e00000;
+    ">
+        المها
+    </div>
+
+    <h1>مدينة المها</h1>
+    <p>القوانين الرسمية للسيرفر</p>
+</header>
+
+<nav>
+    <a href="#general">القوانين العامة</a>
+    <a href="#rp">قوانين الرول بلاي</a>
+    <a href="#police">قوانين الشرطة</a>
+    <a href="#gangs">قوانين العصابات</a>
+    <a href="#support">الدعم الفني</a>
+</nav>
+
+<div class="container">
+
+    <section class="welcome">
+        <h2>مرحباً بك في مدينة المها</h2>
+        <p>
+            يرجى قراءة جميع القوانين والالتزام بها.
+            دخولك إلى السيرفر يعني موافقتك على جميع القوانين والأنظمة.
+        </p>
+    </section>
+
+    <div class="rules">
+
+        <section class="rule-box" id="general">
+            <h3>📜 القوانين العامة</h3>
+            <ul>
+                <li>احترام جميع اللاعبين والإدارة.</li>
+                <li>يمنع السب والشتم والإساءة.</li>
+                <li>يمنع استغلال الثغرات أو الأخطاء.</li>
+                <li>يمنع استخدام البرامج أو الأدوات الممنوعة.</li>
+                <li>يمنع نشر أي محتوى مخالف.</li>
+                <li>يجب الالتزام بتعليمات الإدارة.</li>
+            </ul>
+        </section>
+
+        <section class="rule-box" id="rp">
+            <h3>🎭 قوانين الرول بلاي</h3>
+            <ul>
+                <li>يجب الالتزام بشخصيتك داخل المدينة.</li>
+                <li>يمنع الخروج عن الرول بلاي.</li>
+                <li>يمنع استخدام معلومات خارج الرول بلاي.</li>
+                <li>يمنع قتل اللاعبين بدون سبب رول بلاي.</li>
+                <li>يمنع تخريب السيناريوهات.</li>
+                <li>احترم جميع السيناريوهات داخل المدينة.</li>
+            </ul>
+        </section>
+
+        <section class="rule-box" id="police">
+            <h3>👮 قوانين الشرطة</h3>
+            <ul>
+                <li>يجب الالتزام بالتسلسل الإداري.</li>
+                <li>يمنع استغلال الصلاحيات.</li>
+                <li>يجب التعامل مع المواطنين باحترام.</li>
+                <li>يمنع استخدام القوة بدون سبب.</li>
+                <li>يجب الالتزام بأنظمة الشرطة.</li>
+            </ul>
+        </section>
+
+        <section class="rule-box" id="gangs">
+            <h3>🔫 قوانين العصابات</h3>
+            <ul>
+                <li>يمنع الاعتداء بدون سبب رول بلاي.</li>
+                <li>يجب الالتزام بعدد المشاركين المسموح.</li>
+                <li>يمنع استغلال الرهائن.</li>
+                <li>يجب احترام المناطق والسيناريوهات.</li>
+                <li>يمنع التخريب المتعمد.</li>
+            </ul>
+        </section>
+
+        <section class="rule-box" id="support">
+            <h3>🎫 الدعم الفني</h3>
+            <ul>
+                <li>في حال وجود مشكلة افتح تذكرة.</li>
+                <li>وضح المشكلة بشكل كامل.</li>
+                <li>يمنع فتح تذاكر بدون سبب.</li>
+                <li>احترم موظفي الدعم الفني.</li>
+                <li>في حال عدم إكمال التكت قد يتم إغلاقه.</li>
+            </ul>
+        </section>
+
+        <section class="rule-box">
+            <h3>⚠️ العقوبات</h3>
+            <ul>
+                <li>تحذير.</li>
+                <li>ميوت.</li>
+                <li>سجن.</li>
+                <li>باند مؤقت.</li>
+                <li>باند نهائي.</li>
+                <li>تحدد العقوبة حسب المخالفة.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <section class="important">
+        <h2>⚠️ تنبيه مهم</h2>
+        <p>
+            القوانين قابلة للتعديل والتحديث من إدارة مدينة المها
+            في أي وقت، ويجب على جميع اللاعبين متابعة التحديثات.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © <span>مدينة المها</span>
+</footer>
+
+</body>
+</html>
