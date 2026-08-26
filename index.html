@@ -1,301 +1,172 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مدينة المها | قوانين السيرفر</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: Arial, Tahoma, sans-serif;
-            background: #0b0b0b;
-            color: white;
-            line-height: 1.8;
-        }
-
-        header {
-            background: linear-gradient(135deg, #171717, #0d0d0d);
-            border-bottom: 2px solid #b00000;
-            padding: 30px 20px;
-            text-align: center;
-        }
-
-        .logo {
-            width: 110px;
-            height: 110px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #b00000;
-            margin-bottom: 15px;
-        }
-
-        header h1 {
-            color: #d00000;
-            font-size: 36px;
-            margin-bottom: 5px;
-        }
-
-        header p {
-            color: #aaa;
-            font-size: 16px;
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            background: #111;
-            border-bottom: 1px solid #292929;
-            padding: 12px;
-            text-align: center;
-        }
-
-        nav a {
-            display: inline-block;
-            color: white;
-            text-decoration: none;
-            margin: 5px 10px;
-            padding: 8px 15px;
-            border-radius: 8px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            background: #b00000;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1100px;
-            margin: 35px auto;
-        }
-
-        .welcome {
-            background: linear-gradient(145deg, #151515, #0f0f0f);
-            border: 1px solid #292929;
-            border-right: 4px solid #b00000;
-            border-radius: 12px;
-            padding: 25px;
-            margin-bottom: 30px;
-        }
-
-        .welcome h2 {
-            color: #d00000;
-            margin-bottom: 10px;
-        }
-
-        .rules {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-        .rule-box {
-            background: #151515;
-            border: 1px solid #292929;
-            border-radius: 12px;
-            padding: 22px;
-            transition: 0.3s;
-        }
-
-        .rule-box:hover {
-            transform: translateY(-5px);
-            border-color: #b00000;
-        }
-
-        .rule-box h3 {
-            color: #d00000;
-            margin-bottom: 15px;
-            font-size: 21px;
-        }
-
-        .rule-box ul {
-            padding-right: 20px;
-        }
-
-        .rule-box li {
-            margin-bottom: 8px;
-            color: #ddd;
-        }
-
-        .important {
-            margin-top: 30px;
-            background: #190909;
-            border: 1px solid #700000;
-            border-radius: 12px;
-            padding: 22px;
-        }
-
-        .important h2 {
-            color: #ff2222;
-            margin-bottom: 10px;
-        }
-
-        footer {
-            margin-top: 50px;
-            background: #111;
-            border-top: 1px solid #292929;
-            text-align: center;
-            padding: 25px;
-            color: #888;
-        }
-
-        footer span {
-            color: #d00000;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 28px;
-            }
-
-            .container {
-                width: 94%;
-            }
-
-            nav a {
-                margin: 3px;
-                padding: 7px 10px;
-                font-size: 14px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدينة المها | FiveM Roleplay</title>
+  <meta name="description" content="مدينة المها - تجربة رول بلاي عربية على FiveM">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <!-- إذا عندك صورة للوقو، تقدر تحط رابطها هنا -->
-    <div style="
-        width:110px;
-        height:110px;
-        margin:0 auto 15px;
-        border-radius:50%;
-        background:#b00000;
-        display:flex;
-        align-items:center;
-        justify-content:center;
-        font-size:45px;
-        font-weight:bold;
-        border:3px solid #e00000;
-    ">
-        المها
-    </div>
+  <div class="noise"></div>
 
-    <h1>مدينة المها</h1>
-    <p>القوانين الرسمية للسيرفر</p>
-</header>
+  <header class="navbar">
+    <a class="brand" href="#home">
+      <img src="assets/logo.png" alt="مدينة المها">
+    </a>
 
-<nav>
-    <a href="#general">القوانين العامة</a>
-    <a href="#rp">قوانين الرول بلاي</a>
-    <a href="#police">قوانين الشرطة</a>
-    <a href="#gangs">قوانين العصابات</a>
-    <a href="#support">الدعم الفني</a>
-</nav>
+    <nav>
+      <a class="active" href="#home">الرئيسية</a>
+      <a href="#about">عن المدينة</a>
+      <a href="#rules">القوانين</a>
+      <a href="#jobs">الوظائف</a>
+      <a href="#team">الفريق</a>
+      <a href="#store">المتجر</a>
+      <a href="https://discord.gg/MAHA" target="_blank" rel="noopener">الديسكورد</a>
+    </nav>
 
-<div class="container">
+    <a class="nav-btn" href="#play">دخول للسيرفر</a>
+  </header>
 
-    <section class="welcome">
-        <h2>مرحباً بك في مدينة المها</h2>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img class="hero-logo" src="assets/logo.png" alt="شعار مدينة المها">
+        <span class="eyebrow">أفضل تجربة رول بلاي عربية على FiveM</span>
+        <h1>مدينة <strong>المها</strong></h1>
         <p>
-            يرجى قراءة جميع القوانين والالتزام بها.
-            دخولك إلى السيرفر يعني موافقتك على جميع القوانين والأنظمة.
+          حيث تبدأ قصتك في عالم مليء بالتحدي والإثارة.
+          نظام متكامل، اقتصاد واقعي، مجتمع راقٍ وإدارة تهتم بتجربتك.
         </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#play">🎮 الدخول للسيرفر</a>
+          <a class="btn secondary" href="https://discord.gg/MAHA" target="_blank" rel="noopener">◉ دخول الديسكورد</a>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <b>150+</b>
+          <span>لاعب يومياً</span>
+        </div>
+        <div class="stat">
+          <b>24/7</b>
+          <span>تشغيل مستمر</span>
+        </div>
+        <div class="stat">
+          <b>100%</b>
+          <span>رول بلاي</span>
+        </div>
+        <div class="stat">
+          <b>+50</b>
+          <span>وظيفة وأنظمة</span>
+        </div>
+      </div>
+
+      <a class="scroll" href="#about">تصفح للأسفل <span>⌄</span></a>
     </section>
 
-    <div class="rules">
+    <section class="section" id="about">
+      <div class="section-heading">
+        <span>01 — عن المدينة</span>
+        <h2>عيش قصتك <em>بطريقتك</em></h2>
+        <p>مدينة المها صُممت لتقدم تجربة رول بلاي عربية فخمة، مستقرة وممتعة لكل لاعب.</p>
+      </div>
 
-        <section class="rule-box" id="general">
-            <h3>📜 القوانين العامة</h3>
-            <ul>
-                <li>احترام جميع اللاعبين والإدارة.</li>
-                <li>يمنع السب والشتم والإساءة.</li>
-                <li>يمنع استغلال الثغرات أو الأخطاء.</li>
-                <li>يمنع استخدام البرامج أو الأدوات الممنوعة.</li>
-                <li>يمنع نشر أي محتوى مخالف.</li>
-                <li>يجب الالتزام بتعليمات الإدارة.</li>
-            </ul>
-        </section>
-
-        <section class="rule-box" id="rp">
-            <h3>🎭 قوانين الرول بلاي</h3>
-            <ul>
-                <li>يجب الالتزام بشخصيتك داخل المدينة.</li>
-                <li>يمنع الخروج عن الرول بلاي.</li>
-                <li>يمنع استخدام معلومات خارج الرول بلاي.</li>
-                <li>يمنع قتل اللاعبين بدون سبب رول بلاي.</li>
-                <li>يمنع تخريب السيناريوهات.</li>
-                <li>احترم جميع السيناريوهات داخل المدينة.</li>
-            </ul>
-        </section>
-
-        <section class="rule-box" id="police">
-            <h3>👮 قوانين الشرطة</h3>
-            <ul>
-                <li>يجب الالتزام بالتسلسل الإداري.</li>
-                <li>يمنع استغلال الصلاحيات.</li>
-                <li>يجب التعامل مع المواطنين باحترام.</li>
-                <li>يمنع استخدام القوة بدون سبب.</li>
-                <li>يجب الالتزام بأنظمة الشرطة.</li>
-            </ul>
-        </section>
-
-        <section class="rule-box" id="gangs">
-            <h3>🔫 قوانين العصابات</h3>
-            <ul>
-                <li>يمنع الاعتداء بدون سبب رول بلاي.</li>
-                <li>يجب الالتزام بعدد المشاركين المسموح.</li>
-                <li>يمنع استغلال الرهائن.</li>
-                <li>يجب احترام المناطق والسيناريوهات.</li>
-                <li>يمنع التخريب المتعمد.</li>
-            </ul>
-        </section>
-
-        <section class="rule-box" id="support">
-            <h3>🎫 الدعم الفني</h3>
-            <ul>
-                <li>في حال وجود مشكلة افتح تذكرة.</li>
-                <li>وضح المشكلة بشكل كامل.</li>
-                <li>يمنع فتح تذاكر بدون سبب.</li>
-                <li>احترم موظفي الدعم الفني.</li>
-                <li>في حال عدم إكمال التكت قد يتم إغلاقه.</li>
-            </ul>
-        </section>
-
-        <section class="rule-box">
-            <h3>⚠️ العقوبات</h3>
-            <ul>
-                <li>تحذير.</li>
-                <li>ميوت.</li>
-                <li>سجن.</li>
-                <li>باند مؤقت.</li>
-                <li>باند نهائي.</li>
-                <li>تحدد العقوبة حسب المخالفة.</li>
-            </ul>
-        </section>
-
-    </div>
-
-    <section class="important">
-        <h2>⚠️ تنبيه مهم</h2>
-        <p>
-            القوانين قابلة للتعديل والتحديث من إدارة مدينة المها
-            في أي وقت، ويجب على جميع اللاعبين متابعة التحديثات.
-        </p>
+      <div class="feature-grid">
+        <article class="feature"><div class="icon">♜</div><h3>أنظمة متكاملة</h3><p>أنظمة مصممة بعناية لتمنحك تجربة واقعية ومتوازنة.</p></article>
+        <article class="feature"><div class="icon">◆</div><h3>مجتمع راقٍ</h3><p>مجتمع عربي يهتم بالمتعة والاحترام وجودة الرول بلاي.</p></article>
+        <article class="feature"><div class="icon">⚡</div><h3>أداء مستقر</h3><p>سيرفر سريع وتجربة لعب مستقرة على مدار الساعة.</p></article>
+        <article class="feature"><div class="icon">★</div><h3>تجربة مختلفة</h3><p>محتوى مستمر، فعاليات وأنظمة تمنحك سبباً للعودة.</p></article>
+      </div>
     </section>
 
-</div>
+    <section class="section dark" id="rules">
+      <div class="section-heading">
+        <span>02 — القوانين</span>
+        <h2>الرول بلاي يبدأ <em>بالاحترام</em></h2>
+        <p>اطلع على أهم القواعد قبل دخولك للمدينة.</p>
+      </div>
+      <div class="rules">
+        <div><b>01</b><h3>احترام اللاعبين</h3><p>الالتزام بالاحترام وعدم الإساءة أو التخريب.</p></div>
+        <div><b>02</b><h3>الرول بلاي أولاً</h3><p>حافظ على شخصية لاعبك والتزم بسياق الأحداث.</p></div>
+        <div><b>03</b><h3>ممنوع استغلال الثغرات</h3><p>أي استغلال للأنظمة أو الثغرات يعرضك للعقوبة.</p></div>
+      </div>
+    </section>
 
-<footer>
-    جميع الحقوق محفوظة © <span>مدينة المها</span>
-</footer>
+    <section class="section" id="jobs">
+      <div class="section-heading">
+        <span>03 — الوظائف</span>
+        <h2>اختر <em>طريقك</em></h2>
+        <p>ابدأ من الصفر وابنِ قصتك ومكانتك داخل المدينة.</p>
+      </div>
+      <div class="jobs">
+        <div class="job">👮 <span>الشرطة</span></div>
+        <div class="job">🚑 <span>الإسعاف</span></div>
+        <div class="job">🔧 <span>الميكانيكي</span></div>
+        <div class="job">🚕 <span>النقل</span></div>
+        <div class="job">🏢 <span>قطاع حكومي</span></div>
+        <div class="job">💼 <span>أعمال خاصة</span></div>
+      </div>
+    </section>
 
+    <section class="section dark" id="team">
+      <div class="section-heading">
+        <span>04 — الفريق</span>
+        <h2>فريق <em>مدينة المها</em></h2>
+        <p>ضع هنا أسماء وصور طاقم الإدارة لاحقاً.</p>
+      </div>
+      <div class="team">
+        <div class="member"><div class="avatar">👑</div><h3>اسم المالك</h3><span>Owner</span></div>
+        <div class="member"><div class="avatar">★</div><h3>اسم المؤسس</h3><span>Founder</span></div>
+        <div class="member"><div class="avatar">◆</div><h3>اسم الإداري</h3><span>Admin</span></div>
+        <div class="member"><div class="avatar">◉</div><h3>اسم الدعم</h3><span>Support</span></div>
+      </div>
+    </section>
+
+    <section class="cta" id="play">
+      <img src="assets/logo.png" alt="" />
+      <span>جاهز تبدأ قصتك؟</span>
+      <h2>مدينة المها <em>بانتظارك</em></h2>
+      <p>ادخل السيرفر وابدأ رحلتك الآن.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#">🎮 اتصال FiveM</a>
+        <a class="btn secondary" href="https://discord.gg/MAHA" target="_blank" rel="noopener">◉ مجتمع الديسكورد</a>
+      </div>
+    </section>
+
+    <section class="section" id="store">
+      <div class="section-heading">
+        <span>05 — المتجر</span>
+        <h2>متجر <em>مدينة المها</em></h2>
+        <p>مكان مخصص لربط متجر السيرفر لاحقاً.</p>
+      </div>
+      <div class="store-box">سيتم إضافة المتجر هنا</div>
+    </section>
+
+    <section class="section dark" id="discord">
+      <div class="discord-box">
+        <div>
+          <span>مجتمع مدينة المها</span>
+          <h2>انضم إلى الديسكورد</h2>
+          <p>تابع الأخبار، الفعاليات والتحديثات وتواصل مع مجتمع المدينة.</p>
+        </div>
+        <a class="btn primary" href="https://discord.gg/MAHA" target="_blank" rel="noopener">دخول الديسكورد</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.png" alt="مدينة المها">
+    <p>© 2026 مدينة المها — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
